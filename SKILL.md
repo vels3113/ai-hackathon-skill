@@ -1,5 +1,5 @@
 ---
-name: llm-hackathon-playbook
+name: ai-hackathon-skill
 description: Use when preparing for or competing in an AI/LLM hackathon, building a 24-48h demo app, deciding what to ship after a challenge drops, or writing a submission / demo-video script. Trigger phrases include "hackathon prep", "we have N hours", "what should we build for the hackathon", "how do I pitch this demo", "just got our hackathon challenge". Also use when the sole or primary judging criterion is "Energy" or similar vibes-based scoring.
 ---
 
